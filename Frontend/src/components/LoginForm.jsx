@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import LoginLeftside from './LoginLeftside'
+import LoginLeftSide from './LoginLeftSide'
 import { Link, useNavigate } from 'react-router-dom'
 import { ArrowLeftIcon, EyeOffIcon, EyeIcon, Loader2Icon } from 'lucide-react'
 import {toast} from "react-hot-toast"
@@ -40,7 +40,7 @@ const LoginForm = ({ role, title, subtitle }) => {
 
   return (
     <div className='min-h-screen flex flex-col md:flex-row'>
-      <LoginLeftside />
+      <LoginLeftSide />
 
       <div className='flex-1 flex items-center justify-center p-6 sm:p-12 bg-white'>
         <div className='w-full max-w-md animate-fade-in'>

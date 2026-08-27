@@ -1,6 +1,6 @@
 import React from 'react'
 
-const LoginLeftside = () => {
+const LoginLeftSide = () => {
   
   return (
     <div className='hidden md:flex w-1/2 bg-indigo-950 relative overflow-hidden border-r border-slate-200'>
@@ -15,4 +15,4 @@ const LoginLeftside = () => {
   )
 }
 
-export default LoginLeftside
+export default LoginLeftSide;

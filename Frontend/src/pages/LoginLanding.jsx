@@ -1,5 +1,5 @@
 import React from 'react'
-import LoginLeftside from '../components/LoginLeftside'
+import LoginLeftSide from '../components/LoginLeftSide'
 import { ShieldIcon, UserIcon, ArrowRightIcon } from "lucide-react"
 import { Link, Navigate } from "react-router-dom"
 import Loading from '../components/Loading'
@@ -29,7 +29,7 @@ const LoginLanding = () => {
 
   return (
     <div className='min-h-screen flex flex-col md:flex-row'>
-      <LoginLeftside />
+      <LoginLeftSide />
 
       <div className='w-full md:w-1/2 flex flex-col items-center justify-center p-6 sm:p-12 lg:p-16 relative overflow-y-auto min-h-screen'>
 
